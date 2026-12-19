@@ -1,6 +1,6 @@
 # Building a real vs fake image classifier with classical machine learning
 
-**Research question.** How accurately can a classifier distinguish real photographs from AI-generated images of people, animals, food, objects and scenes using only the pixels of a single image?
+**Research question.** Comparison of different classifier on distinguishing real photographs from AI-generated images of people, animals, food, objects and scenes using only the pixels of a single image.
 
 The aim is to build one reusable binary classifier. It should accept a complete image, compute a score and return **REAL (0)** or **FAKE (1)**. A photograph of a city street and an AI-generated rendering of a similar street should receive different labels even when neither contains a person.
 
